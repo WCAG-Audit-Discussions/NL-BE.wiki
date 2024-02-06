@@ -7,7 +7,7 @@ Op deze pagina staat een overzicht per thema. De naam van het thema linkt naar d
 We waarderen je input in de sectie "Issues". Alvast bedankt voor je vragen en je deelname aan de discussie!
 
 De thema's zijn:
-* Afbeeldingen
+* [Afbeeldingen](https://github.com/WCAG-Audit-Discussions/NL-BE/wiki/Afbeeldingen)
 * Pagina structuur en lay-out
 * Kleur
 * Multimedia

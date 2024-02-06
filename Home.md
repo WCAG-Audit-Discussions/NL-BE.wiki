@@ -10,7 +10,7 @@ We waarderen je input in de sectie "Issues". Alvast bedankt voor je vragen en je
 De thema's zijn:
 
 * [Afbeeldingen](https://github.com/WCAG-Audit-Discussions/NL-BE/wiki/Afbeeldingen)
-* Pagina structuur en lay-out
+* [Paginastructuur en lay-out](https://github.com/WCAG-Audit-Discussions/NL-BE/wiki/Pagina-structuur-en-lay%E2%80%90out)
 * Kleur
 * Multimedia
 * Navigatie

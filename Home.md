@@ -9,12 +9,12 @@ We waarderen je input in de sectie "Issues". Alvast bedankt voor je vragen en je
 
 De thema's zijn:
 
-[Afbeeldingen](https://github.com/WCAG-Audit-Discussions/NL-BE/wiki/Afbeeldingen)
-Pagina structuur en lay-out
-Kleur
-Multimedia
-Navigatie
-Pagina content
-Formulieren
-PDF
-Anders
+* [Afbeeldingen](https://github.com/WCAG-Audit-Discussions/NL-BE/wiki/Afbeeldingen)
+* Pagina structuur en lay-out
+* Kleur
+* Multimedia
+* Navigatie
+* Pagina content
+* Formulieren
+* PDF
+* Anders

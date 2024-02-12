@@ -38,3 +38,21 @@ volgt
 
 ## Success criterion 2.4.11 Focus Not Obscured (Minimum) (AA)
 volgt
+
+## Success criterion 2.5.1: Pointer gestures (Level A)
+volgt
+
+## Success criterion 2.5.2: Pointer cancellation (Level A)
+volgt
+
+## Success criterion 2.5.3: Label in name (Level A)
+volgt
+
+## Success criterion 2.5.4: Motion actuation (Level A)
+volgt 
+
+## Success criterion 2.5.7 Dragging Movements (AA)
+volgt
+
+## Success criterion 2.5.8 Target Size (Minimum) (AA)
+volgt

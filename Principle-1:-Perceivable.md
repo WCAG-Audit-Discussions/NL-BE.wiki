@@ -17,7 +17,7 @@
 * Consensus passed:
 * Consensus failed:
 ## Success criterion 1.3.1: Info and Relationships (Level A)
-* Consensus passed:
+* [Informative content via CSS](https://github.com/WCAG-Audit-Discussions/NL-BE/issues/68)
 * Consensus failed:
 ## Success criterion 1.3.2: Meaningful Sequence (Level A)
 * Consensus passed:

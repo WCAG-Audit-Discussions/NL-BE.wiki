@@ -32,7 +32,7 @@
 * Consensus passed:
 * Consensus failed:
 ## Success criterion 2.4.6: Headings and Labels (Level AA)
-* Consensus passed:
+* [Unieke labeltekst binnen een pagina](https://github.com/WCAG-Audit-Discussions/NL-BE/issues/67)
 * Consensus failed:
 ## Success criterion 2.4.7: Focus Visible (Level AA)
 * Consensus passed:

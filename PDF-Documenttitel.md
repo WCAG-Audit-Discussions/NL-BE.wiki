@@ -1,4 +1,3 @@
-# Documenttitel
 
 Onderdeel van [PDF onderzoeken](PDF-onderzoeken).
 

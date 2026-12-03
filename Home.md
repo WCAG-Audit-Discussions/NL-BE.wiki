@@ -13,3 +13,5 @@ Deze website is opgericht met als
 
 [Huidige lijst browsers en AT](https://github.com/WCAG-Audit-Discussions/NL-BE/issues/6)
 
+### PDF onderzoeken
+[Testpunten voor pdf, met EN 301 549](PDF-onderzoeken)
